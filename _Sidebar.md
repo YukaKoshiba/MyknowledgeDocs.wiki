@@ -1,1 +1,1 @@
-* HOME(https://github.com/YukaKoshiba/MyknowledgeDocs/wiki)
+* [HOME](https://github.com/YukaKoshiba/MyknowledgeDocs/wiki)
