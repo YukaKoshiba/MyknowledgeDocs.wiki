@@ -1,6 +1,6 @@
 * [HOME](https://github.com/YukaKoshiba/MyknowledgeDocs/wiki)
   * 4.GitHub
-
+    * [English](https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/4.GitHub-(in-English))
     * [日本語](https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/4.GitHub)
 
   * 5.Digital Marketing
