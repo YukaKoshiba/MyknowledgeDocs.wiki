@@ -1,7 +1,8 @@
 Welcome to the MyknowledgeDocs wiki!<br>
 
+<h3>Table of contents/目次</h3>
+
 <p>
-Table of contents/目次<br>
 1.<br>
 2.<br>
 3.<br>
