@@ -8,4 +8,5 @@ Welcome to the MyknowledgeDocs wiki!<br>
 3.<br>
 4.GitHub<br>
 5.Degital Marketing/デジタルマーケティング<br>
+6.開発手法<br>
 </p>
