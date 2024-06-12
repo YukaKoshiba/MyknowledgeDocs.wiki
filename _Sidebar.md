@@ -7,6 +7,6 @@
     * <a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/5.Marketing">English</a>
     * <a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/5.%E3%83%87%E3%82%B8%E3%82%BF%E3%83%AB%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0">日本語</a>
 
-  * 6.Software development methodologies/ソフトウェア開発手法
+  * 6.Software development methodologies(ソフトウェア開発手法)
     * [English]()
     * <a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/6.%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2%E9%96%8B%E7%99%BA%E6%89%8B%E6%B3%95">日本語</a>
