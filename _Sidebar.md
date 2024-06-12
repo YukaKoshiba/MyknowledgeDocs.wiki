@@ -1,7 +1,7 @@
-* [HOME](https://github.com/YukaKoshiba/MyknowledgeDocs/wiki)
+*  <a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki">HOME</a>
   * 4.GitHub
     * <a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/4.GitHub-(in-English)">English</a>
-    * [日本語](https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/4.GitHub)
+    * <a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/4.GitHub">日本語</a>
 
   * 5.Digital Marketing
     * [English](https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/5.Marketing)
