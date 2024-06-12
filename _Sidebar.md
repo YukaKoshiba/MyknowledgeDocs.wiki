@@ -9,4 +9,4 @@
 
   * 6.Software development methodologies/ソフトウェア開発手法
     * [English]()
-    * [日本語]()
+    * <a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/6.%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2%E9%96%8B%E7%99%BA%E6%89%8B%E6%B3%95">日本語</a>
