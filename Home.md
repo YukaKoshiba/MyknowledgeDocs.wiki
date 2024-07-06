@@ -4,7 +4,7 @@ Welcome to the MyknowledgeDocs wiki!<br>
 
 <p>
 1.Harware/ハードウェア<br>
-2.Shortcut/ショートカット<br>
+2.Keyboard Shortcuts/キーボードショートカット<br>
 3.Network/ネットワーク<br>
 4.Git/GitHub<br>
 5.Degital Marketing/デジタルマーケティング<br>
