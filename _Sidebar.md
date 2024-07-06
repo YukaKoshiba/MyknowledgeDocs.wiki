@@ -3,7 +3,7 @@
     * <a href="">English</a>
     * <a href="">日本語</a>
 
-  * 2.Shortcut
+  * 2.Keyboard Shortcuts
     * <a href="">English</a>
     * <a href="">日本語</a>
 
