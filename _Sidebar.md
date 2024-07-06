@@ -1,4 +1,16 @@
 *  <a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki">HOME</a>
+  * 1.Harware
+    * <a href="">English</a>
+    * <a href="">日本語</a>
+
+  * 2.Shortcut
+    * <a href="">English</a>
+    * <a href="">日本語</a>
+
+  * 3.Network
+    * <a href="">English</a>
+    * <a href="">日本語</a>
+
   * 4.Git/GitHub
     * <a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/4.GitHub-(in-English)">English</a>
     * <a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/4.GitHub">日本語</a>
