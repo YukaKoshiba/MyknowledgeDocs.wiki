@@ -1,5 +1,5 @@
 *  <a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki">HOME</a>
-  * 4.GitHub
+  * 4.Git/GitHub
     * <a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/4.GitHub-(in-English)">English</a>
     * <a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/4.GitHub">日本語</a>
 
