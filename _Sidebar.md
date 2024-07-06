@@ -1,5 +1,5 @@
 *  <a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki">HOME</a>
-  * 1.Harware
+  * 1.Harware *Scheduled to be created in the future
     * <a href="">English</a>
     * <a href="">日本語</a>
 
@@ -7,7 +7,7 @@
     * <a href="">English</a>
     * <a href="">日本語</a>
 
-  * 3.Network
+  * 3.Network *Scheduled to be created in the future
     * <a href="">English</a>
     * <a href="">日本語</a>
 
