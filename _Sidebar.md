@@ -21,7 +21,7 @@
 
   * 6.Software development methodologies
     * <a href="">English</a>
-    * <a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/6.%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2%E9%96%8B%E7%99%BA%E6%89%8B%E6%B3%95">日本語</a>
+    * <a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/99.%E4%B8%80%E8%88%AC">日本語</a>
 
   * 99.General
     * <a href="">English</a>
