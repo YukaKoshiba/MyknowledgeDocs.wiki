@@ -1,7 +1,7 @@
 *  <a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki">HOME</a>
-  * 1.Harware *Scheduled to be created in the future
+  * 1.Hardware
     * <a href="">English</a>
-    * <a href="">日本語</a>
+    * <a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/1.%E3%83%8F%E3%83%BC%E3%83%89%E3%82%A6%E3%82%A7%E3%82%A2">日本語</a>
 
   * 2.Keyboard Shortcuts
     * <a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/2.Keyboard-Shortcuts">English</a>
