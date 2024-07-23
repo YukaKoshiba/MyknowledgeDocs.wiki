@@ -3,7 +3,7 @@ Welcome to the MyknowledgeDocs wiki!<br>
 <h3>Table of contents/目次</h3>
 
 <p>
-1.Harware/ハードウェア<br>
+1.Hardware/ハードウェア<br>
 2.Keyboard Shortcuts/キーボードショートカット<br>
 3.Network/ネットワーク<br>
 4.Git/GitHub<br>
