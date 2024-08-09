@@ -7,7 +7,7 @@
     * <a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/2.Keyboard-Shortcuts">English</a>
     * <a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/2.%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89%E3%82%B7%E3%83%A7%E3%83%BC%E3%83%88%E3%82%AB%E3%83%83%E3%83%88">日本語</a>
 
-  * 3.Network *Scheduled to be created in the future
+  * 3.Network/Internet/WWW
     * <a href="">English</a>
     * <a href="">日本語</a>
 
