@@ -16,20 +16,21 @@
 )</p>
 
 <p>4.Front End Development</p>
-    <p>HTML (
-    <a href="">English</a> / 
-    <a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/4.Front-End-Development_HTML">日本語</a>
-    )</p>
 
-    <p>CSS (
-    <a href="">English</a> / 
-    <a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/4.Front-End-Development_CSS">日本語</a>
-    )</p>
+<p>--- HTML (
+<a href="">English</a> / 
+<a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/4.Front-End-Development_HTML">日本語</a>
+)</p>
 
-    <p>JavaScript (
-    <a href="">English</a> / 
-    <a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/4.Front-End-Development_JavaScript">日本語</a>
-    )</p>
+<p>--- CSS (
+<a href="">English</a> / 
+<a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/4.Front-End-Development_CSS">日本語</a>
+)</p>
+
+<p>---  JavaScript (
+<a href="">English</a> / 
+<a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/4.Front-End-Development_JavaScript">日本語</a>
+)</p>
 
 <p>5.Digital Marketing (
     <a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/5.Marketing">English</a> / 
