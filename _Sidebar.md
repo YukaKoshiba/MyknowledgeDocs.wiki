@@ -12,13 +12,13 @@
     * <a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/3.Network%E3%83%BBInternet%E3%83%BBWWW">日本語</a>
 
   * 4.4.Front End Development
-    HTML
+    HTML<br>
     * <a href="">English</a>
     * <a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/4.Front-End-Development_HTML">日本語</a>
-    CSS
+    CSS<br>
     * <a href="">English</a>
     * <a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/4.Front-End-Development_CSS">日本語</a>
-    JavaScript
+    JavaScript<br>
     * <a href="">English</a>
     * <a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/4.Front-End-Development_JavaScript">日本語</a>
 
