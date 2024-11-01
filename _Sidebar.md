@@ -22,12 +22,12 @@
 <a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/4.Front-End-Development_HTML">日本語</a>
 )</p>
 
-<p>--- CSS (
+<p>--- CSS・Bootstrap・Sass (
 <a href="">English</a> / 
 <a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/4.Front-End-Development_CSS">日本語</a>
 )</p>
 
-<p>---  JavaScript (
+<p>---  JavaScript・jQuery (
 <a href="">English</a> / 
 <a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/4.Front-End-Development_JavaScript">日本語</a>
 )</p>
