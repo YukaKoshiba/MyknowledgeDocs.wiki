@@ -47,6 +47,18 @@
     <a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/4.GitHub">日本語</a>
 )</p>
 
+97.Programming
+<p>98.Algorithm (
+    <a href="">English</a> / 
+    <a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/97.-%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%9F%E3%83%B3%E3%82%B0#%E3%82%A8%E3%82%B9%E3%82%B1%E3%83%BC%E3%83%97%E3%82%B7%E3%83%BC%E3%82%B1%E3%83%B3%E3%82%B9">日本語</a>
+)</p>
+
+97.Algorithm
+<p>98.Algorithm (
+    <a href="">English</a> / 
+    <a href="">日本語</a>
+)</p>
+
 <p>99.General (
     <a href="">English</a> / 
     <a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/99.%E4%B8%80%E8%88%AC">日本語</a>
