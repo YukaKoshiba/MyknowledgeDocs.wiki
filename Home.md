@@ -13,5 +13,7 @@ Welcome to the MyknowledgeDocs wiki!<br>
 5.Degital Marketing/デジタルマーケティング<br>
 6.Software development methodologies/ソフトウェア開発手法<br>
 7.Git/GitHub<br>
+97.Programming/プログミング<br>
+98.Algorithm/アルゴリズム<br>
 99.General/一般
 </p>
