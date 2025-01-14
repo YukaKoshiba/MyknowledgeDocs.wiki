@@ -54,7 +54,7 @@
 
 <p>98.Algorithm (
     <a href="">English</a> / 
-    <a href="">日本語</a>
+    <a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/97.%E3%82%A2%E3%83%AB%E3%82%B4%E3%83%AA%E3%82%BA%E3%83%A0">日本語</a>
 )</p>
 
 <p>99.General (
