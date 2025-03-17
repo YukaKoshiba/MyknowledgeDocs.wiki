@@ -18,15 +18,15 @@ English /
 </p>
 
 <p><b>04.Front End Development</b><br>
-   --- HTML<br>
-    <a href="">English</a> / 
-    <a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/4.Front-End-Development_HTML">日本語</a>
-   --- CSS・Bootstrap・Sass<br>
-    English / 
-    <a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/4.Front-End-Development_CSS">日本語</a>
-   --- JavaScript・jQuery・React<br>
-    English / 
-    <a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/4.Front-End-Development_JavaScript">日本語</a>
+--- HTML 
+<a href="">English</a> / 
+<a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/4.Front-End-Development_HTML">日本語</a><br>
+--- CSS・Bootstrap・Sass
+English / 
+<a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/4.Front-End-Development_CSS">日本語</a><br>
+--- JavaScript・jQuery・React
+English / 
+<a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/4.Front-End-Development_JavaScript">日本語</a>
 </p>
 
 <p><b>05.Degital Marketing/デジタルマーケティング</b>　
