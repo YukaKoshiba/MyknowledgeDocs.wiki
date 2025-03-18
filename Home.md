@@ -56,7 +56,7 @@ English /
 
 <p><b>12.C</hb>　
 English / 
-<a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/12.C#%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8%E5%87%BA%E5%8A%9B">日本語</a>
+<a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/12.C">日本語</a>
 </p>
 
 <p><b>96.Programming/プログミング</b>　
