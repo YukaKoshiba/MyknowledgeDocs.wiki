@@ -47,7 +47,7 @@
     <a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/4.GitHub">日本語</a>
 )</p>
 
-<p>8.Hardware
+<p>8.Hardware/Memory/Data Structure
     <a href="">English</a> / 
     <a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/8.Hardware-%E3%83%8F%E3%83%BC%E3%83%89%E3%82%A6%E3%82%A7%E3%82%A2">日本語</a>
 </p>
