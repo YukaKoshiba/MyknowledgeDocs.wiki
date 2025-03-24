@@ -47,15 +47,15 @@
     <a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/4.GitHub">日本語</a>
 )</p>
 
-<p>8.Hardware/Memory/Data Structure
+<p>8.Hardware/Memory/Data Structure (
     <a href="">English</a> / 
     <a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/8.%E3%83%8F%E3%83%BC%E3%83%89%E3%82%A6%E3%82%A7%E3%82%A2%E3%83%BB%E3%83%A1%E3%83%A2%E3%83%AA%E3%83%BB%E3%83%87%E3%83%BC%E3%82%BF%E6%A7%8B%E9%80%A0">日本語</a>
-</p>
+)</p>
 
-<p>10.Python (　
+<p>10.Python (
     <a href="">English</a> / 
     <a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/10.Python">日本語</a>
-</p>
+)</p>
 
 <p>12.C (
     <a href="">English</a> / 
