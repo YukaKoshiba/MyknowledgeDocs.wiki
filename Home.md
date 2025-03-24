@@ -51,7 +51,7 @@ English /
 
 <p><b>10.Python</b>　
 English / 
-<a href="">日本語</a>
+<a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/10.Python">日本語</a>
 </p>
 
 <p><b>12.C</hb>　
