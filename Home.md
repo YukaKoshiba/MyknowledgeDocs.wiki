@@ -69,9 +69,9 @@ English /
 <a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/97.%E3%82%A2%E3%83%AB%E3%82%B4%E3%83%AA%E3%82%BA%E3%83%A0">日本語</a>
 </p>
 
-<p><b>98.CLI</b>　
+<p><b>98.Terminal・CLI</b>　
 English / 
-<a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/98.CLI">日本語</a>
+<a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/98.Terminal%E3%83%BBCLI#http%E3%82%B5%E3%83%BC%E3%83%90%E3%83%BC%E3%82%92%E8%B5%B7%E5%8B%95%E3%81%99%E3%82%8B">日本語</a>
 </p>
 
 <p><b>99.General/一般</b>　
