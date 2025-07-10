@@ -22,7 +22,7 @@ Welcome to the MyknowledgeDocs wiki!<br>
 <a href="">English</a> / 
 <a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/4.Front-End-Development_HTML">日本語</a><br>
 --- CSS・Bootstrap・Sass
-English / 
+<a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/4.Front-End-Development%E2%80%90CSS">English</a> / 
 <a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/4.Front-End-Development_CSS">日本語</a><br>
 --- JavaScript・jQuery・React
 English / 
