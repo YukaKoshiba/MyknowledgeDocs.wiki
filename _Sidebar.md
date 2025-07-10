@@ -11,7 +11,7 @@
 )</p>
 
 <p>3.Network/Internet/WWW (
-    <a href="">English</a> / 
+    <a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/3.Network,-Internet,-WWW">English</a> / 
     <a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/3.Network%E3%83%BBInternet%E3%83%BBWWW">日本語</a>
 )</p>
 
