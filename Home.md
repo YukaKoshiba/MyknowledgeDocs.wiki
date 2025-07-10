@@ -60,7 +60,7 @@ English /
 </p>
 
 <p><b>96.Programming/プログミング</b>　
-<a ref="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/96.-Programming">English</a> / 
+<a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/96.-Programming">English</a> / 
 <a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/96.-%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%9F%E3%83%B3%E3%82%B0">日本語</a>
 </p>
 
