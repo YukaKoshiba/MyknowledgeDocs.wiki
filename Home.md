@@ -19,7 +19,7 @@ Welcome to the MyknowledgeDocs wiki!<br>
 
 <p><b>04.Front End Development</b><br>
 --- HTML 
-<a href="">English</a> / 
+<a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/4.Front-End-Development%E2%80%90HTML">English</a> / 
 <a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/4.Front-End-Development_HTML">日本語</a><br>
 --- CSS・Bootstrap・Sass
 <a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/4.Front-End-Development%E2%80%90CSS">English</a> / 
