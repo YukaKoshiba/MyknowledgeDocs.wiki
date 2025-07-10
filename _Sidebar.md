@@ -74,7 +74,7 @@
 
 
 <p>98.Terminal・CLI (
-    <a href="">English</a> / 
+    <a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/98.Terminal,-CLI">English</a> / 
     <a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/98.Terminal%E3%83%BBCLI">日本語</a>
 )</p>
 
