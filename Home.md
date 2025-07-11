@@ -55,7 +55,7 @@ English /
 </p>
 
 <p><b>12.C</hb>　
-English / 
+<A href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/12.-C">English</a> / 
 <a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/12.C">日本語</a>
 </p>
 
