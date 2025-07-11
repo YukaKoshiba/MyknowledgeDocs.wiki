@@ -79,6 +79,6 @@
 )</p>
 
 <p>99.General (
-    <a href="">English</a> / 
+    <a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/99.General">English</a> / 
     <a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/99.%E4%B8%80%E8%88%AC">日本語</a>
 )</p>
