@@ -28,7 +28,7 @@
 )</p>
 
 <p>---  JavaScript・jQuery (
-<a href="">English</a> / 
+<a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/4.Front-End-Development%E2%80%90JavaScript">English</a> / 
 <a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/4.Front-End-Development_JavaScript">日本語</a>
 )</p>
 
