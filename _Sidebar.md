@@ -59,7 +59,7 @@
 
 <p>12.C (
     <a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/12.-C">English</a> / 
-    <a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/12.C#%E3%83%A1%E3%83%83%E3%82%BB%E3%83%BC%E3%82%B8%E5%87%BA%E5%8A%9B">日本語</a>
+    <a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/12.C">日本語</a>
 )</p>
 
 <p>96.Programming (
