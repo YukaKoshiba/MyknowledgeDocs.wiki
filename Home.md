@@ -54,6 +54,11 @@ English /
 <a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/10.Python">日本語</a>
 </p>
 
+<p><b>11.SQL</b>　
+English / 
+<a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/11.SQL">日本語</a>
+</p>
+
 <p><b>12.C</b>　
 <A href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/12.-C">English</a> / 
 <a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/12.C">日本語</a>
