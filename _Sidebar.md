@@ -52,6 +52,11 @@
     <a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/8.%E3%83%8F%E3%83%BC%E3%83%89%E3%82%A6%E3%82%A7%E3%82%A2%E3%83%BB%E3%83%A1%E3%83%A2%E3%83%AA%E3%83%BB%E3%83%87%E3%83%BC%E3%82%BF%E6%A7%8B%E9%80%A0">日本語</a>
 )</p>
 
+<p>9.Database (
+    <a href="">English</a> / 
+    <a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/9.%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%83%BC%E3%82%B9">日本語</a>
+)</p>
+
 <p>10.Python (
     <a href="">English</a> / 
     <a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/10.Python">日本語</a>
