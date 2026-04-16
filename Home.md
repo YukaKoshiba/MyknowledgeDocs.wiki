@@ -69,6 +69,11 @@ English /
 <a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/12.C">日本語</a>
 </p>
 
+<p><b>Cloud Computing</b>
+<a href="">English</a> / 
+<a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/13.%E3%82%AF%E3%83%A9%E3%82%A6%E3%83%89%E3%83%BB%E3%82%B3%E3%83%B3%E3%83%94%E3%83%A5%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0">日本語</a>
+</p>
+
 <p><b>14.Container Service</b>
 <a href="">English</a> / 
 <a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/14.%E3%82%B3%E3%83%B3%E3%83%86%E3%83%8A%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9">日本語</a>
