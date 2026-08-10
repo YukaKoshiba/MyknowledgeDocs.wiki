@@ -79,6 +79,11 @@ English /
 <a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/14.%E3%82%B3%E3%83%B3%E3%83%86%E3%83%8A%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9">日本語</a>
 </p>
 
+<p><b>95.AI</b>　
+<a href="">English</a> / 
+<a href="">日本語</a>
+</p>
+
 <p><b>96.Programming/プログミング</b>　
 <a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/96.-Programming">English</a> / 
 <a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/96.-%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%9F%E3%83%B3%E3%82%B0">日本語</a>
