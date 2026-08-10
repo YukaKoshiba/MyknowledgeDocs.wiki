@@ -81,7 +81,7 @@ English /
 
 <p><b>95.AI</b>　
 <a href="">English</a> / 
-<a href="">日本語</a>
+<a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/95.-AI">日本語</a>
 </p>
 
 <p><b>96.Programming/プログミング</b>　
