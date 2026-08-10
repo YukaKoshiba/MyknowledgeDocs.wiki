@@ -82,7 +82,7 @@
     <a href="https://github.com/YukaKoshiba/MyknowledgeDocs/wiki/14.%E3%82%B3%E3%83%B3%E3%83%86%E3%83%8A%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9">日本語</a>
 )</p>
 
-<p>90.AI (
+<p>95.AI (
     <a href="">English</a> / 
     <a href="">日本語</a>
 )</p>
